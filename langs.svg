@@ -14,33 +14,33 @@
     <circle class="ring-bg" cx="130" cy="130" r="82" fill="none" stroke-width="40"/>
     <circle cx="130" cy="130" r="82" fill="none"
       stroke="#ec915c" stroke-width="40"
-      stroke-dasharray="267.19389288045556 248.02730230827046" stroke-dashoffset="0.00"/>
+      stroke-dasharray="266.97364043371647 248.24755475500956" stroke-dashoffset="0.00"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#701516" stroke-width="40"
-      stroke-dasharray="80.6933258562909 434.5278693324351" stroke-dashoffset="-267.79"/>
+      stroke-dasharray="80.62646453346231 434.59473065526373" stroke-dashoffset="-267.57"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#f1e05a" stroke-width="40"
-      stroke-dasharray="62.64832039850089 452.5728747902251" stroke-dashoffset="-349.09"/>
+      stroke-dasharray="62.59630055155791 452.6248946371681" stroke-dashoffset="-348.80"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#44a51c" stroke-width="40"
-      stroke-dasharray="61.18553176342785 454.0356634252982" stroke-dashoffset="-412.34"/>
+      stroke-dasharray="61.55846899972535 453.6627261890007" stroke-dashoffset="-412.00"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#00ADD8" stroke-width="40"
-      stroke-dasharray="15.233534436771873 499.98766075195414" stroke-dashoffset="-474.12"/>
+      stroke-dasharray="15.22051182948716 500.00068335923885" stroke-dashoffset="-474.15"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#3572A5" stroke-width="40"
-      stroke-dasharray="11.233449203106927 503.9877459856191" stroke-dashoffset="-489.95"/>
+      stroke-dasharray="11.223716545979043 503.997478642747" stroke-dashoffset="-489.98"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#244776" stroke-width="40"
-      stroke-dasharray="6.400421718550726 508.8207734701753" stroke-dashoffset="-501.79"/>
+      stroke-dasharray="6.394664081604149 508.82653110712187" stroke-dashoffset="-501.80"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#000080" stroke-width="40"
-      stroke-dasharray="5.832718931621288 509.38847625710474" stroke-dashoffset="-508.79"/>
+      stroke-dasharray="5.827428213193641 509.3937669755324" stroke-dashoffset="-508.79"/>
   </g>
   <g>
       <rect x="250" y="23" width="13" height="13" rx="3" fill="#ec915c"/>
       <text x="272" y="34" class="name">Zig</text>
-      <text x="460" y="34" class="pct" text-anchor="end">52.0%</text>
+      <text x="460" y="34" class="pct" text-anchor="end">51.9%</text>
     </g>
 <g>
       <rect x="250" y="49" width="13" height="13" rx="3" fill="#701516"/>
@@ -55,7 +55,7 @@
 <g>
       <rect x="250" y="101" width="13" height="13" rx="3" fill="#44a51c"/>
       <text x="272" y="112" class="name">QML</text>
-      <text x="460" y="112" class="pct" text-anchor="end">12.0%</text>
+      <text x="460" y="112" class="pct" text-anchor="end">12.1%</text>
     </g>
 <g>
       <rect x="250" y="127" width="13" height="13" rx="3" fill="#00ADD8"/>
