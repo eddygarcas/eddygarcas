@@ -14,48 +14,48 @@
     <circle class="ring-bg" cx="130" cy="130" r="82" fill="none" stroke-width="40"/>
     <circle cx="130" cy="130" r="82" fill="none"
       stroke="#ec915c" stroke-width="40"
-      stroke-dasharray="255.21564979959524 260.0055453891308" stroke-dashoffset="0.00"/>
+      stroke-dasharray="254.47252445026913 260.7486707384569" stroke-dashoffset="0.00"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#701516" stroke-width="40"
-      stroke-dasharray="74.98823561437955 440.23295957434647" stroke-dashoffset="-255.82"/>
-<circle cx="130" cy="130" r="82" fill="none"
-      stroke="#f1e05a" stroke-width="40"
-      stroke-dasharray="58.209611910172434 457.0115832785536" stroke-dashoffset="-331.40"/>
+      stroke-dasharray="74.7686574375171 440.4525377512089" stroke-dashoffset="-255.07"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#44a51c" stroke-width="40"
-      stroke-dasharray="57.2438200796584 457.9773751090676" stroke-dashoffset="-390.21"/>
+      stroke-dasharray="58.49304860987878 456.72814657884726" stroke-dashoffset="-330.44"/>
+<circle cx="130" cy="130" r="82" fill="none"
+      stroke="#f1e05a" stroke-width="40"
+      stroke-dasharray="58.03877438155087 457.18242080717516" stroke-dashoffset="-389.53"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#A97BFF" stroke-width="40"
-      stroke-dasharray="34.32939879454717 480.89179639417887" stroke-dashoffset="-448.06"/>
+      stroke-dasharray="34.30735007219533 480.9138451165307" stroke-dashoffset="-448.17"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#00ADD8" stroke-width="40"
-      stroke-dasharray="14.122351669199027 501.098843519527" stroke-dashoffset="-482.99"/>
+      stroke-dasharray="14.079584337584851 501.1416108511412" stroke-dashoffset="-483.08"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#3572A5" stroke-width="40"
-      stroke-dasharray="10.402988708771343 504.8182064799547" stroke-dashoffset="-497.71"/>
+      stroke-dasharray="10.37102584866391 504.8501693400621" stroke-dashoffset="-497.76"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#244776" stroke-width="40"
-      stroke-dasharray="5.909138612402874 509.31205657632313" stroke-dashoffset="-508.71"/>
+      stroke-dasharray="5.890230051066055 509.33096513766" stroke-dashoffset="-508.73"/>
   </g>
   <g>
       <rect x="250" y="23" width="13" height="13" rx="3" fill="#ec915c"/>
       <text x="272" y="34" class="name">Zig</text>
-      <text x="460" y="34" class="pct" text-anchor="end">49.7%</text>
+      <text x="460" y="34" class="pct" text-anchor="end">49.5%</text>
     </g>
 <g>
       <rect x="250" y="49" width="13" height="13" rx="3" fill="#701516"/>
       <text x="272" y="60" class="name">Ruby</text>
-      <text x="460" y="60" class="pct" text-anchor="end">14.7%</text>
+      <text x="460" y="60" class="pct" text-anchor="end">14.6%</text>
     </g>
 <g>
-      <rect x="250" y="75" width="13" height="13" rx="3" fill="#f1e05a"/>
-      <text x="272" y="86" class="name">JavaScript</text>
-      <text x="460" y="86" class="pct" text-anchor="end">11.4%</text>
+      <rect x="250" y="75" width="13" height="13" rx="3" fill="#44a51c"/>
+      <text x="272" y="86" class="name">QML</text>
+      <text x="460" y="86" class="pct" text-anchor="end">11.5%</text>
     </g>
 <g>
-      <rect x="250" y="101" width="13" height="13" rx="3" fill="#44a51c"/>
-      <text x="272" y="112" class="name">QML</text>
-      <text x="460" y="112" class="pct" text-anchor="end">11.2%</text>
+      <rect x="250" y="101" width="13" height="13" rx="3" fill="#f1e05a"/>
+      <text x="272" y="112" class="name">JavaScript</text>
+      <text x="460" y="112" class="pct" text-anchor="end">11.4%</text>
     </g>
 <g>
       <rect x="250" y="127" width="13" height="13" rx="3" fill="#A97BFF"/>
@@ -65,7 +65,7 @@
 <g>
       <rect x="250" y="153" width="13" height="13" rx="3" fill="#00ADD8"/>
       <text x="272" y="164" class="name">Go</text>
-      <text x="460" y="164" class="pct" text-anchor="end">2.9%</text>
+      <text x="460" y="164" class="pct" text-anchor="end">2.8%</text>
     </g>
 <g>
       <rect x="250" y="179" width="13" height="13" rx="3" fill="#3572A5"/>
