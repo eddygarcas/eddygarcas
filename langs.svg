@@ -14,53 +14,53 @@
     <circle class="ring-bg" cx="130" cy="130" r="82" fill="none" stroke-width="40"/>
     <circle cx="130" cy="130" r="82" fill="none"
       stroke="#ec915c" stroke-width="40"
-      stroke-dasharray="254.47252445026913 260.7486707384569" stroke-dashoffset="0.00"/>
+      stroke-dasharray="250.33568835604513 264.8855068326809" stroke-dashoffset="0.00"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#701516" stroke-width="40"
-      stroke-dasharray="74.7686574375171 440.4525377512089" stroke-dashoffset="-255.07"/>
+      stroke-dasharray="72.96084839465686 442.26034679406916" stroke-dashoffset="-250.94"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#44a51c" stroke-width="40"
-      stroke-dasharray="58.49304860987878 456.72814657884726" stroke-dashoffset="-330.44"/>
+      stroke-dasharray="57.07562986740373 458.1455653213223" stroke-dashoffset="-324.50"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#f1e05a" stroke-width="40"
-      stroke-dasharray="58.03877438155087 457.18242080717516" stroke-dashoffset="-389.53"/>
+      stroke-dasharray="56.63225195971933 458.5889432290067" stroke-dashoffset="-382.17"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#A97BFF" stroke-width="40"
-      stroke-dasharray="34.30735007219533 480.9138451165307" stroke-dashoffset="-448.17"/>
+      stroke-dasharray="43.84687357217319 471.37432161655283" stroke-dashoffset="-439.40"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#00ADD8" stroke-width="40"
-      stroke-dasharray="14.079584337584851 501.1416108511412" stroke-dashoffset="-483.08"/>
+      stroke-dasharray="13.72747662844971 501.4937185602763" stroke-dashoffset="-483.85"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#3572A5" stroke-width="40"
-      stroke-dasharray="10.37102584866391 504.8501693400621" stroke-dashoffset="-497.76"/>
+      stroke-dasharray="10.107872431673423 505.11332275705263" stroke-dashoffset="-498.18"/>
 <circle cx="130" cy="130" r="82" fill="none"
       stroke="#244776" stroke-width="40"
-      stroke-dasharray="5.890230051066055 509.33096513766" stroke-dashoffset="-508.73"/>
+      stroke-dasharray="5.734553978604667 509.4866412101214" stroke-dashoffset="-508.89"/>
   </g>
   <g>
       <rect x="250" y="23" width="13" height="13" rx="3" fill="#ec915c"/>
       <text x="272" y="34" class="name">Zig</text>
-      <text x="460" y="34" class="pct" text-anchor="end">49.5%</text>
+      <text x="460" y="34" class="pct" text-anchor="end">48.7%</text>
     </g>
 <g>
       <rect x="250" y="49" width="13" height="13" rx="3" fill="#701516"/>
       <text x="272" y="60" class="name">Ruby</text>
-      <text x="460" y="60" class="pct" text-anchor="end">14.6%</text>
+      <text x="460" y="60" class="pct" text-anchor="end">14.3%</text>
     </g>
 <g>
       <rect x="250" y="75" width="13" height="13" rx="3" fill="#44a51c"/>
       <text x="272" y="86" class="name">QML</text>
-      <text x="460" y="86" class="pct" text-anchor="end">11.5%</text>
+      <text x="460" y="86" class="pct" text-anchor="end">11.2%</text>
     </g>
 <g>
       <rect x="250" y="101" width="13" height="13" rx="3" fill="#f1e05a"/>
       <text x="272" y="112" class="name">JavaScript</text>
-      <text x="460" y="112" class="pct" text-anchor="end">11.4%</text>
+      <text x="460" y="112" class="pct" text-anchor="end">11.1%</text>
     </g>
 <g>
       <rect x="250" y="127" width="13" height="13" rx="3" fill="#A97BFF"/>
       <text x="272" y="138" class="name">Kotlin</text>
-      <text x="460" y="138" class="pct" text-anchor="end">6.8%</text>
+      <text x="460" y="138" class="pct" text-anchor="end">8.6%</text>
     </g>
 <g>
       <rect x="250" y="153" width="13" height="13" rx="3" fill="#00ADD8"/>
@@ -75,6 +75,6 @@
 <g>
       <rect x="250" y="205" width="13" height="13" rx="3" fill="#244776"/>
       <text x="272" y="216" class="name">CoffeeScript</text>
-      <text x="460" y="216" class="pct" text-anchor="end">1.3%</text>
+      <text x="460" y="216" class="pct" text-anchor="end">1.2%</text>
     </g>
 </svg>
